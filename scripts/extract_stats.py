@@ -476,6 +476,38 @@ def extract_player_stats(filepath):
 def main():
     script_dir = os.path.dirname(os.path.abspath(__file__))
     repo_dir = os.path.dirname(script_dir)
+    output_path = os.path.join(repo_dir, "src", "data", "player_stats.json")
+    legacy_joins_path = os.path.join(repo_dir, "src", "data", "legacy_joins.json")
+
+    legacy_joins = {}
+    if os.path.isfile(legacy_joins_path):
+        try:
+            with open(legacy_joins_path, "r", encoding="utf-8") as f:
+                legacy_joins = json.load(f)
+        except Exception:
+            pass
+
+    existing_stats = {}
+    if os.path.isfile(output_path):
+        try:
+            with open(output_path, "r", encoding="utf-8") as f:
+                existing_stats = json.load(f)
+        except Exception:
+            pass
+
+    if "--apply-legacy" in sys.argv:
+        updated = 0
+        for uuid, legacy_date in legacy_joins.items():
+            if uuid not in existing_stats:
+                existing_stats[uuid] = {"first_joined": legacy_date}
+                updated += 1
+            elif existing_stats[uuid].get("first_joined") != legacy_date:
+                existing_stats[uuid]["first_joined"] = legacy_date
+                updated += 1
+        with open(output_path, "w", encoding="utf-8") as out:
+            json.dump(existing_stats, out, indent=2)
+        print(f"Applied {updated} legacy join dates to {output_path}.")
+        return
 
     stats_dir = None
     if len(sys.argv) > 1:
@@ -493,7 +525,6 @@ def main():
         print(f"Stats directory '{stats_dir}' not found. Skipping stats extraction.", file=sys.stderr)
         return
 
-    output_path = os.path.join(repo_dir, "src", "data", "player_stats.json")
     stat_files = glob.glob(os.path.join(stats_dir, "*.json"))
 
     master_stats = {}
@@ -501,6 +532,30 @@ def main():
         for uuid, stats in executor.map(extract_player_stats, stat_files):
             if stats:
                 master_stats[uuid] = stats
+
+    cutoff_dt = datetime(2021, 7, 1)
+
+    for uuid, stats in master_stats.items():
+        if uuid in legacy_joins:
+            stats["first_joined"] = legacy_joins[uuid]
+        elif uuid in existing_stats and existing_stats[uuid].get("first_joined"):
+            old_str = existing_stats[uuid]["first_joined"]
+            try:
+                old_dt = datetime.strptime(old_str, "%b %d, %Y")
+                if old_dt < cutoff_dt:
+                    stats["first_joined"] = old_str
+            except Exception:
+                pass
+
+    for uuid, old_record in existing_stats.items():
+        if uuid not in master_stats:
+            master_stats[uuid] = old_record
+            if uuid in legacy_joins:
+                master_stats[uuid]["first_joined"] = legacy_joins[uuid]
+
+    for uuid, legacy_date in legacy_joins.items():
+        if uuid not in master_stats:
+            master_stats[uuid] = {"first_joined": legacy_date}
 
     with open(output_path, "w", encoding="utf-8") as out:
         json.dump(master_stats, out, indent=2)
