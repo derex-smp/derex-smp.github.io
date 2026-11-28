@@ -72,7 +72,7 @@ def main():
                 for rec in json.load(existing_file):
                     if rec.get("punishmentDate", 0) < 1736000000000:
                         raw_uuid = rec.get("uuid", "").replace("-", "").lower()
-                        if raw_uuid:
+                        if re.fullmatch(r"[0-9a-f]{32}", raw_uuid):
                             punishments_by_uuid[raw_uuid] = rec
         except Exception:
             pass
@@ -95,10 +95,9 @@ def main():
 
                         name = vals[1].strip()
                         raw_uuid = vals[2].strip().replace("-", "").lower()
-                        if len(raw_uuid) == 32:
-                            uuid_str = f"{raw_uuid[:8]}-{raw_uuid[8:12]}-{raw_uuid[12:16]}-{raw_uuid[16:20]}-{raw_uuid[20:]}"
-                        else:
-                            uuid_str = vals[2].strip()
+                        if not re.fullmatch(r"[0-9a-f]{32}", raw_uuid):
+                            continue
+                        uuid_str = f"{raw_uuid[:8]}-{raw_uuid[8:12]}-{raw_uuid[12:16]}-{raw_uuid[16:20]}-{raw_uuid[20:]}"
 
                         start_time = int(vals[6].strip())
 
