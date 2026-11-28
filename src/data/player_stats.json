@@ -260,7 +260,8 @@
     "torches": 123,
     "gapples": 2,
     "tools_broken": 7,
-    "beds_blown": 2
+    "beds_blown": 2,
+    "first_joined": "Sep 28, 2020"
   },
   "2264449a-bdd7-49f3-b98e-34d0c954f674": {
     "playtime": 251,
@@ -498,7 +499,7 @@
     "trades": 10746,
     "pearls": 657,
     "totems": 2,
-    "first_joined": "Jul 31, 2021"
+    "first_joined": "Jan 13, 2021"
   },
   "5fec79e9-b10b-4b59-88ed-43bd5a841686": {
     "playtime": 5368,
@@ -1010,7 +1011,8 @@
     "soups": 1,
     "potions": 1,
     "water_buckets": 1,
-    "pearls": 5
+    "pearls": 5,
+    "first_joined": "Feb 22, 2021"
   },
   "afe20413-aa4e-4dcf-88da-3fd90019d1c3": {
     "playtime": 27,
@@ -1072,7 +1074,7 @@
     "animals_bred": 177,
     "trades": 53,
     "beds_blown": 15,
-    "first_joined": "Aug 06, 2021"
+    "first_joined": "Aug 31, 2020"
   },
   "ae1c0786-d654-431b-9cc8-53853d90bc90": {
     "playtime": 185952,
@@ -1238,7 +1240,8 @@
     "walked": 0,
     "fallen": 0,
     "jumps": 127,
-    "damage_taken": 30
+    "damage_taken": 30,
+    "first_joined": "Jun 16, 2021"
   },
   "f5247ee2-28d9-4a03-9113-784deb5c3a30": {
     "playtime": 15712,
@@ -1271,7 +1274,8 @@
     "junk_food": 4,
     "records": 1,
     "tools_broken": 3,
-    "beds_blown": 1
+    "beds_blown": 1,
+    "first_joined": "Oct 18, 2020"
   },
   "2e721f1f-6376-46a2-b28e-0189c6ebe00e": {
     "playtime": 5672,
@@ -1609,7 +1613,7 @@
     "trades": 21487,
     "pearls": 744,
     "totems": 108,
-    "first_joined": "Jul 29, 2021"
+    "first_joined": "Sep 07, 2020"
   },
   "dbca887a-8367-4ee9-ac2f-96ae0444f7b2": {
     "playtime": 5576,
@@ -1873,7 +1877,8 @@
     "trades": 53075,
     "pearls": 326,
     "totems": 20,
-    "beds_blown": 122
+    "beds_blown": 122,
+    "first_joined": "Sep 08, 2020"
   },
   "9fcc7946-b699-4ca8-aaba-f7d69cb4c80f": {
     "playtime": 22,
@@ -2047,7 +2052,8 @@
     "tools_broken": 16,
     "animals_bred": 110,
     "trades": 661,
-    "pearls": 35
+    "pearls": 35,
+    "first_joined": "Dec 29, 2020"
   },
   "4ac2fd18-f861-4e32-bbd0-f299f547436d": {
     "playtime": 8,
@@ -2214,7 +2220,8 @@
     "signs": 2,
     "grindstone": 3,
     "shears": 29,
-    "tools_broken": 17
+    "tools_broken": 17,
+    "first_joined": "Dec 28, 2020"
   },
   "51db3a6a-de35-473f-ab82-4f8d1a3fba88": {
     "playtime": 1587,
@@ -2246,7 +2253,8 @@
     "deaths": 1,
     "mob_kills": 2,
     "trees": 4,
-    "weapons": 2
+    "weapons": 2,
+    "first_joined": "Mar 01, 2021"
   },
   "824f0973-46ea-401a-94a6-bd02e3704cf4": {
     "playtime": 95,
@@ -2393,7 +2401,8 @@
     "grindstone": 1,
     "fish_eaten": 1,
     "tools_broken": 6,
-    "pearls": 10
+    "pearls": 10,
+    "first_joined": "Dec 26, 2020"
   },
   "a900f264-08eb-4577-a3ce-7a28c32cf5d7": {
     "playtime": 20,
@@ -2441,7 +2450,8 @@
     "water_buckets": 109,
     "tools_broken": 81,
     "animals_bred": 106,
-    "trades": 12
+    "trades": 12,
+    "first_joined": "Dec 29, 2020"
   },
   "e2d8c87d-b455-4423-b4ee-c1c7c667e49d": {
     "playtime": 7142,
@@ -2922,7 +2932,8 @@
     "potions": 2,
     "water_buckets": 125,
     "tools_broken": 79,
-    "animals_bred": 22
+    "animals_bred": 22,
+    "first_joined": "Apr 03, 2021"
   },
   "77fafad3-ee0b-4b3c-a103-414a0653078d": {
     "playtime": 8,
@@ -3087,7 +3098,7 @@
     "animals_bred": 9,
     "trades": 689,
     "pearls": 5,
-    "first_joined": "Jul 31, 2021"
+    "first_joined": "Sep 06, 2020"
   },
   "7d6cac2b-1214-403a-8d32-5f67d5c7afae": {
     "playtime": 237,
@@ -4049,7 +4060,8 @@
     "tools_broken": 21,
     "animals_bred": 55,
     "trades": 1243,
-    "pearls": 119
+    "pearls": 119,
+    "first_joined": "Oct 01, 2020"
   },
   "d1e928a0-3125-4b0b-9de4-e7b4f31416d7": {
     "playtime": 185,
@@ -4084,7 +4096,8 @@
     "weapons": 3,
     "raw_meat": 12,
     "junk_food": 2,
-    "tools_broken": 2
+    "tools_broken": 2,
+    "first_joined": "Oct 13, 2020"
   },
   "67988f67-d5d4-4326-aa8c-a1092f45b986": {
     "playtime": 1357,
@@ -4616,7 +4629,8 @@
     "deaths": 3,
     "torches": 1,
     "raw_meat": 6,
-    "junk_food": 6
+    "junk_food": 6,
+    "first_joined": "Oct 03, 2020"
   },
   "c2e2b859-f2b8-4d45-8a40-ccf6189d298e": {
     "playtime": 538833,
@@ -4685,7 +4699,7 @@
     "trades": 8789,
     "pearls": 517,
     "totems": 1,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Dec 28, 2020"
   },
   "bd7f1157-3d75-47df-91b3-f8f6c706d599": {
     "playtime": 38,
@@ -4902,7 +4916,8 @@
     "animals_bred": 264,
     "trades": 55326,
     "pearls": 224,
-    "totems": 13
+    "totems": 13,
+    "first_joined": "Sep 20, 2020"
   },
   "43f491d7-a6a7-4eb0-8cf1-de34aa79acbc": {
     "playtime": 413716,
@@ -4972,7 +4987,7 @@
     "trades": 1489,
     "pearls": 336,
     "totems": 2,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Dec 27, 2020"
   },
   "e9084d0b-c328-4a1b-b841-176e29940c7a": {
     "playtime": 858681,
@@ -5434,7 +5449,7 @@
     "trades": 2376,
     "pearls": 155,
     "totems": 3,
-    "first_joined": "Aug 07, 2021"
+    "first_joined": "Jan 15, 2021"
   },
   "ca4f09ad-3b66-417c-a454-0ab540e07679": {
     "playtime": 1012152,
@@ -5503,7 +5518,7 @@
     "trades": 82,
     "pearls": 33,
     "totems": 7,
-    "first_joined": "Aug 02, 2021"
+    "first_joined": "Nov 22, 2020"
   },
   "437c4485-165f-475b-a588-00172012d3c6": {
     "playtime": 105,
@@ -5775,7 +5790,8 @@
     "excavator": 1,
     "trees": 1,
     "baker": 16,
-    "signs": 1
+    "signs": 1,
+    "first_joined": "Jan 28, 2021"
   },
   "b6c02c25-ca56-4e92-b5df-2eda5e6e7372": {
     "playtime": 3549,
@@ -6304,7 +6320,7 @@
     "animals_bred": 66,
     "trades": 17636,
     "pearls": 29,
-    "first_joined": "Aug 05, 2021"
+    "first_joined": "Oct 01, 2020"
   },
   "c48bcee2-26e9-4210-a6d7-c97e4231b33b": {
     "playtime": 125,
@@ -6835,7 +6851,8 @@
     "animals_bred": 130,
     "trades": 1441,
     "pearls": 1437,
-    "totems": 1
+    "totems": 1,
+    "first_joined": "Oct 10, 2020"
   },
   "b197518a-4f2b-4002-8264-cfe7d2aeb204": {
     "playtime": 5359,
@@ -6859,7 +6876,8 @@
     "excavator": 5,
     "weapons": 1,
     "torches": 38,
-    "signs": 5
+    "signs": 5,
+    "first_joined": "Nov 22, 2020"
   },
   "6c5957a7-ecbd-4a80-a9b6-3130eb0ca2b9": {
     "playtime": 13,
@@ -6909,7 +6927,8 @@
     "water_buckets": 65,
     "tools_broken": 5,
     "animals_bred": 4,
-    "trades": 413
+    "trades": 413,
+    "first_joined": "Sep 11, 2020"
   },
   "c0c0a35a-b67d-40c5-9b48-641b30520324": {
     "playtime": 6,
@@ -6955,7 +6974,8 @@
     "damage_taken": 50,
     "excavator": 8,
     "sugarcane": 4,
-    "signs": 1
+    "signs": 1,
+    "first_joined": "Jun 01, 2021"
   },
   "cabd9fe7-2aba-462d-99b1-b24469b734c3": {
     "playtime": 1295,
@@ -7388,7 +7408,8 @@
     "soups": 1,
     "potions": 3,
     "water_buckets": 53,
-    "tools_broken": 22
+    "tools_broken": 22,
+    "first_joined": "May 31, 2021"
   },
   "7f496188-b3f5-4f8e-83ca-9acf5f181ed2": {
     "playtime": 739,
@@ -7490,7 +7511,8 @@
     "animals_bred": 339,
     "trades": 4483,
     "pearls": 896,
-    "totems": 34
+    "totems": 34,
+    "first_joined": "Sep 29, 2020"
   },
   "e3c422b4-3870-45b7-a979-ad3ad4f3c317": {
     "playtime": 1575327,
@@ -7562,7 +7584,7 @@
     "pearls": 325,
     "totems": 25,
     "beds_blown": 164,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Jan 09, 2021"
   },
   "b3ff00b2-d382-47ed-883f-6091b1bad9a5": {
     "playtime": 55,
@@ -7625,7 +7647,8 @@
     "water_buckets": 95,
     "tools_broken": 18,
     "trades": 16,
-    "pearls": 9
+    "pearls": 9,
+    "first_joined": "Feb 06, 2021"
   },
   "12df3081-e4ed-46dc-88cd-0fe200547d9f": {
     "playtime": 447697,
@@ -7964,7 +7987,7 @@
     "trades": 2259,
     "pearls": 88,
     "totems": 4,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Dec 30, 2020"
   },
   "d4045076-3f64-4b65-b328-4a85ffb872f6": {
     "playtime": 255399,
@@ -8116,7 +8139,8 @@
     "weapons": 3,
     "loom": 1,
     "raw_meat": 1,
-    "tools_broken": 1
+    "tools_broken": 1,
+    "first_joined": "Jan 17, 2021"
   },
   "ff253e85-7ac9-450e-bc94-25bece112ca5": {
     "playtime": 2705,
@@ -8627,7 +8651,8 @@
     "tools_broken": 10,
     "animals_bred": 1,
     "trades": 451,
-    "pearls": 14
+    "pearls": 14,
+    "first_joined": "Dec 27, 2020"
   },
   "02a6ff41-bf31-4ea9-a048-a87b527d3962": {
     "playtime": 100,
@@ -8659,7 +8684,8 @@
     "torches": 39,
     "signs": 3,
     "tools_broken": 13,
-    "animals_bred": 9
+    "animals_bred": 9,
+    "first_joined": "Mar 30, 2021"
   },
   "9bd1bccb-c040-44cf-8ede-c08322bad37c": {
     "playtime": 254,
@@ -8753,7 +8779,7 @@
     "potions": 2,
     "water_buckets": 9,
     "pearls": 8,
-    "first_joined": "Aug 05, 2021"
+    "first_joined": "Feb 21, 2021"
   },
   "ea992e74-bcb9-4f0c-bd09-a63051098336": {
     "playtime": 124,
@@ -9227,7 +9253,8 @@
     "tools_broken": 13,
     "animals_bred": 29,
     "trades": 751,
-    "pearls": 15
+    "pearls": 15,
+    "first_joined": "Feb 12, 2021"
   },
   "6e33e996-4f7b-4cdd-ab6d-77ed5dc2af57": {
     "playtime": 199,
@@ -9303,7 +9330,7 @@
     "trades": 837,
     "pearls": 152,
     "totems": 1,
-    "first_joined": "Aug 03, 2021"
+    "first_joined": "Mar 31, 2021"
   },
   "3a73b94e-3bb8-4861-a95a-908d11defe61": {
     "playtime": 171,
@@ -9324,7 +9351,8 @@
     "fallen": 0,
     "jumps": 242,
     "damage_dealt": 20,
-    "damage_taken": 30
+    "damage_taken": 30,
+    "first_joined": "May 09, 2021"
   },
   "da547e32-630c-42ac-a60a-e256de0ea57c": {
     "playtime": 100880,
@@ -9851,7 +9879,8 @@
     "climbed": 0,
     "fallen": 0,
     "jumps": 230,
-    "damage_taken": 20
+    "damage_taken": 20,
+    "first_joined": "Dec 07, 2020"
   },
   "c91eaca4-a53f-4d68-bf64-7d97245ee4e9": {
     "playtime": 235,
@@ -10109,7 +10138,8 @@
     "torches": 22,
     "soups": 8,
     "water_buckets": 1,
-    "tools_broken": 2
+    "tools_broken": 2,
+    "first_joined": "Nov 23, 2020"
   },
   "eb41bfa5-d2e9-4141-9540-dc20df111a88": {
     "playtime": 189,
@@ -10427,7 +10457,7 @@
     "trades": 157,
     "pearls": 14,
     "totems": 1,
-    "first_joined": "Jul 31, 2021"
+    "first_joined": "Dec 20, 2020"
   },
   "c2004f32-f22d-4c8d-a9d7-7070b2f6a450": {
     "playtime": 17750,
@@ -11038,7 +11068,7 @@
     "trades": 1728,
     "pearls": 382,
     "totems": 1,
-    "first_joined": "Sep 08, 2021"
+    "first_joined": "Feb 27, 2021"
   },
   "3597758c-36eb-4b2e-8dc9-ea1b65e807ef": {
     "playtime": 275,
@@ -11182,7 +11212,7 @@
     "pearls": 173,
     "totems": 22,
     "beds_blown": 27,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Jan 09, 2021"
   },
   "bff496e7-2bcd-48d4-8292-35bd203c8d19": {
     "playtime": 3790,
@@ -11603,7 +11633,7 @@
     "trades": 566,
     "pearls": 382,
     "totems": 6,
-    "first_joined": "Jul 30, 2021"
+    "first_joined": "Oct 03, 2020"
   },
   "899f7601-db7e-43f4-bafb-275938f5bf5d": {
     "playtime": 1948,
@@ -12137,7 +12167,8 @@
     "junk_food": 1,
     "tools_broken": 2,
     "pearls": 3,
-    "beds_blown": 1
+    "beds_blown": 1,
+    "first_joined": "Jan 16, 2021"
   },
   "59c6751d-9c73-47c5-91e5-013b35b01c1d": {
     "playtime": 87931,
@@ -12541,7 +12572,8 @@
     "tools_broken": 2,
     "animals_bred": 1,
     "trades": 268,
-    "pearls": 470
+    "pearls": 470,
+    "first_joined": "Jan 04, 2021"
   },
   "6e54be26-6d20-4e7e-83f1-f14cf4175016": {
     "playtime": 12,
@@ -13053,7 +13085,7 @@
     "weapons": 2,
     "torches": 13,
     "tools_broken": 2,
-    "first_joined": "Mar 16, 2025"
+    "first_joined": "Feb 21, 2021"
   },
   "f4028358-6005-42d4-a2ef-6a126f9072d0": {
     "playtime": 3923,
@@ -13198,7 +13230,8 @@
     "tools_broken": 15,
     "animals_bred": 27,
     "trades": 5294,
-    "pearls": 40
+    "pearls": 40,
+    "first_joined": "Sep 08, 2020"
   },
   "12720f5b-269c-4b61-976a-6bada5f02f0d": {
     "playtime": 4312,
@@ -13698,7 +13731,8 @@
     "raw_meat": 11,
     "junk_food": 12,
     "water_buckets": 17,
-    "tools_broken": 1
+    "tools_broken": 1,
+    "first_joined": "Jun 06, 2021"
   },
   "ab5adfea-e36c-4daa-9be5-ce76467c13f4": {
     "playtime": 62,
@@ -13828,7 +13862,8 @@
     "animals_bred": 221,
     "trades": 6800,
     "pearls": 1939,
-    "beds_blown": 9
+    "beds_blown": 9,
+    "first_joined": "Oct 23, 2020"
   },
   "07858104-9a38-4d81-81c5-bd08c7743160": {
     "playtime": 229340,
@@ -14082,7 +14117,7 @@
     "tools_broken": 55,
     "animals_bred": 6,
     "trades": 1037,
-    "first_joined": "Aug 04, 2021"
+    "first_joined": "Oct 18, 2020"
   },
   "2c89d31d-244f-40f7-8fd6-2eac119e8a2f": {
     "playtime": 202,
@@ -14134,7 +14169,7 @@
     "bells": 1,
     "trades": 3,
     "pearls": 47,
-    "first_joined": "Jul 07, 2024"
+    "first_joined": "Jan 09, 2021"
   },
   "d08b9ec9-78a1-4875-95a1-7f60710938d4": {
     "playtime": 633,
@@ -14282,7 +14317,8 @@
     "water_buckets": 215,
     "tools_broken": 5,
     "animals_bred": 2,
-    "trades": 27
+    "trades": 27,
+    "first_joined": "Dec 26, 2020"
   },
   "5cedbda3-b5e8-4841-86eb-703d10b3b481": {
     "playtime": 13241,
@@ -14617,7 +14653,8 @@
     "water_buckets": 125,
     "tools_broken": 20,
     "trades": 186,
-    "pearls": 5
+    "pearls": 5,
+    "first_joined": "Feb 02, 2021"
   },
   "50b8144f-d689-41d2-b9c2-452179442a42": {
     "playtime": 181,
@@ -14876,7 +14913,8 @@
     "deaths": 2,
     "excavator": 1,
     "armor": 5,
-    "weapons": 5
+    "weapons": 5,
+    "first_joined": "Feb 22, 2021"
   },
   "6002ebfd-fc91-4a84-80ac-5c89dce0a0cd": {
     "playtime": 4,
@@ -15292,7 +15330,8 @@
     "trades": 1173,
     "pearls": 36,
     "totems": 3,
-    "beds_blown": 9
+    "beds_blown": 9,
+    "first_joined": "Dec 21, 2020"
   },
   "fcbfc2c5-9b90-49c9-bfb6-7a0731bf2f84": {
     "playtime": 2613,
@@ -15530,7 +15569,8 @@
     "shears": 1,
     "water_buckets": 22,
     "tools_broken": 7,
-    "trades": 108
+    "trades": 108,
+    "first_joined": "Oct 10, 2020"
   },
   "875d3047-f4e0-4e15-a8f5-65545de2ad64": {
     "playtime": 32,
@@ -15650,7 +15690,7 @@
     "trades": 2805,
     "pearls": 80,
     "totems": 2,
-    "first_joined": "Aug 02, 2021"
+    "first_joined": "Nov 13, 2020"
   },
   "91e49b66-734f-4889-b9fe-9eb54c674c26": {
     "playtime": 113293,
@@ -15817,7 +15857,8 @@
     "raw_meat": 2,
     "junk_food": 2,
     "potions": 2,
-    "water_buckets": 1
+    "water_buckets": 1,
+    "first_joined": "May 30, 2021"
   },
   "5d9966c1-6f84-45a9-a1af-0e12f2c7dac7": {
     "playtime": 165,
@@ -16012,7 +16053,8 @@
     "fish_eaten": 13,
     "raw_meat": 3,
     "water_buckets": 29,
-    "bells": 2
+    "bells": 2,
+    "first_joined": "Apr 29, 2021"
   },
   "fa4e4a5f-9124-4265-8213-2a8962a9e9b8": {
     "playtime": 3139,
@@ -16096,7 +16138,8 @@
     "water_buckets": 80,
     "tools_broken": 14,
     "trades": 36,
-    "pearls": 1
+    "pearls": 1,
+    "first_joined": "Dec 20, 2020"
   },
   "99d8cc80-fdd5-4c5a-9e7d-d1b11f305c06": {
     "playtime": 26,
@@ -16212,7 +16255,7 @@
     "trades": 8490,
     "pearls": 760,
     "totems": 1,
-    "first_joined": "Jul 29, 2021"
+    "first_joined": "Feb 22, 2021"
   },
   "5ecfec1c-0aca-42ff-8060-c933517ed9eb": {
     "playtime": 60931,
@@ -16539,7 +16582,7 @@
     "fish_eaten": 2,
     "raw_meat": 5,
     "junk_food": 5,
-    "first_joined": "Nov 20, 2021"
+    "first_joined": "Mar 03, 2021"
   },
   "d01e18bb-ca10-4c33-94e4-cd9b7507e051": {
     "playtime": 41,
@@ -17135,7 +17178,8 @@
     "raw_meat": 1,
     "junk_food": 1,
     "gapples": 1,
-    "pearls": 23
+    "pearls": 23,
+    "first_joined": "Jan 19, 2021"
   },
   "b95c33c3-27f7-4dcb-9357-8618e4bd9198": {
     "playtime": 265,
@@ -17527,7 +17571,8 @@
     "damage_dealt": 44,
     "damage_taken": 702,
     "deaths": 2,
-    "excavator": 1
+    "excavator": 1,
+    "first_joined": "Nov 15, 2020"
   },
   "d74d791c-f861-473c-a843-ee3639a30668": {
     "playtime": 77,
@@ -17588,7 +17633,8 @@
     "gapples": 1,
     "water_buckets": 1,
     "tools_broken": 1,
-    "pearls": 148
+    "pearls": 148,
+    "first_joined": "Mar 03, 2021"
   },
   "a9cd2a07-92f2-4aa5-81f2-4e266794f690": {
     "playtime": 395,
@@ -17596,7 +17642,8 @@
     "dived": 0,
     "fallen": 0,
     "jumps": 216,
-    "damage_taken": 128
+    "damage_taken": 128,
+    "first_joined": "Jun 22, 2021"
   },
   "057d8199-e591-4be8-ba59-23a133a6e956": {
     "playtime": 1409,
@@ -17918,7 +17965,8 @@
     "animals_bred": 733,
     "trades": 1796,
     "pearls": 31,
-    "totems": 6
+    "totems": 6,
+    "first_joined": "Nov 24, 2020"
   },
   "cd4f7aba-d391-4057-b0e2-e3970cee033b": {
     "playtime": 13,
@@ -18118,7 +18166,7 @@
     "trades": 2531,
     "pearls": 704,
     "totems": 10,
-    "first_joined": "Aug 31, 2026"
+    "first_joined": "Sep 12, 2020"
   },
   "8f681095-d5cc-4988-9d91-034f57297402": {
     "playtime": 21921,
@@ -19036,7 +19084,8 @@
     "fallen": 0,
     "jumps": 1919,
     "damage_taken": 616,
-    "fish_eaten": 5
+    "fish_eaten": 5,
+    "first_joined": "Dec 20, 2020"
   },
   "3dd7221d-f9a7-44c7-b384-4651386390c4": {
     "playtime": 79,
@@ -19699,7 +19748,8 @@
     "animals_bred": 17,
     "trades": 1668,
     "pearls": 221,
-    "totems": 5
+    "totems": 5,
+    "first_joined": "Mar 22, 2021"
   },
   "aceb3402-b97d-4883-9d4f-d1aeed60fa2b": {
     "playtime": 52,
@@ -19825,7 +19875,7 @@
     "trades": 312,
     "pearls": 95,
     "totems": 4,
-    "first_joined": "Jul 31, 2021"
+    "first_joined": "Oct 11, 2020"
   },
   "4e63c2fd-0d98-4d9e-970d-16736e991859": {
     "playtime": 2529,
@@ -20236,7 +20286,8 @@
     "tools_broken": 35,
     "animals_bred": 7,
     "trades": 1115,
-    "pearls": 89
+    "pearls": 89,
+    "first_joined": "Oct 11, 2020"
   },
   "464eceac-402a-41ff-b0e9-de60a6ca17e8": {
     "playtime": 1425,
@@ -20640,7 +20691,8 @@
     "fallen": 0,
     "jumps": 187,
     "damage_taken": 212,
-    "deaths": 1
+    "deaths": 1,
+    "first_joined": "Mar 23, 2021"
   },
   "2ab06f67-63cd-4815-ace6-3aa92d3658ed": {
     "playtime": 35,
@@ -21170,7 +21222,8 @@
     "animals_bred": 474,
     "trades": 2604,
     "pearls": 513,
-    "totems": 11
+    "totems": 11,
+    "first_joined": "Dec 25, 2020"
   },
   "283c08ea-7cca-4841-b028-a41e74c129fe": {
     "playtime": 10922,
@@ -21238,7 +21291,8 @@
     "jumps": 755,
     "damage_dealt": 464,
     "damage_taken": 668,
-    "deaths": 2
+    "deaths": 2,
+    "first_joined": "May 09, 2021"
   },
   "5d9d045a-fc13-4344-ab67-9d233540f4d6": {
     "playtime": 3218,
@@ -21322,7 +21376,8 @@
     "loom": 1,
     "raw_meat": 1,
     "potions": 2,
-    "beds_blown": 1
+    "beds_blown": 1,
+    "first_joined": "Mar 22, 2021"
   },
   "681fcbb1-0ff4-450f-b2f3-d2c8b85fd99b": {
     "playtime": 17806,
@@ -21605,7 +21660,7 @@
     "bells": 37,
     "tools_broken": 53,
     "animals_bred": 17,
-    "first_joined": "Aug 03, 2021"
+    "first_joined": "Jan 08, 2021"
   },
   "16b2ccd1-ef4d-4c72-91a4-c244ec5a99a2": {
     "playtime": 42,
@@ -21779,7 +21834,8 @@
     "potions": 4,
     "water_buckets": 56,
     "tools_broken": 36,
-    "pearls": 12
+    "pearls": 12,
+    "first_joined": "Dec 26, 2020"
   },
   "bc96476b-3a8e-4996-a254-84addcc585b1": {
     "playtime": 33156,
@@ -26805,5 +26861,8 @@
   "91ce056f-3e1e-42be-886f-bc58c12ad65e": {
     "playtime": 60,
     "dived": 0
+  },
+  "369454ed-742e-4808-b59d-c3cb3671de5f": {
+    "first_joined": "Sep 25, 2020"
   }
 }
