@@ -533,19 +533,11 @@ def main():
             if stats:
                 master_stats[uuid] = stats
 
-    cutoff_dt = datetime(2021, 7, 1)
-
     for uuid, stats in master_stats.items():
         if uuid in legacy_joins:
             stats["first_joined"] = legacy_joins[uuid]
         elif uuid in existing_stats and existing_stats[uuid].get("first_joined"):
-            old_str = existing_stats[uuid]["first_joined"]
-            try:
-                old_dt = datetime.strptime(old_str, "%b %d, %Y")
-                if old_dt < cutoff_dt:
-                    stats["first_joined"] = old_str
-            except Exception:
-                pass
+            stats["first_joined"] = existing_stats[uuid]["first_joined"]
 
     for uuid, old_record in existing_stats.items():
         if uuid not in master_stats:

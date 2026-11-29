@@ -3761,7 +3761,7 @@
     "damage_dealt": 8,
     "damage_taken": 880,
     "deaths": 3,
-    "first_joined": "Dec 24, 2021"
+    "first_joined": "Nov 28, 2021"
   },
   "59352875-97ab-4362-89df-9c8cf611f2e9": {
     "playtime": 25,
@@ -26997,5 +26997,86 @@
   },
   "cd9b3914-109a-317f-a2c9-e74d5b59d218": {
     "first_joined": "Nov 28, 2026"
+  },
+  "1d006817-d0ef-4a08-b1cd-bd56d2fb2258": {
+    "playtime": 1256,
+    "walked": 1,
+    "ridden": 0,
+    "swum": 0,
+    "dived": 0,
+    "climbed": 0,
+    "fallen": 0,
+    "jumps": 457,
+    "damage_dealt": 4759,
+    "damage_taken": 2346,
+    "deaths": 8,
+    "mob_kills": 23,
+    "coal": 14,
+    "stone": 36,
+    "weapons": 2,
+    "baker": 8,
+    "fish_eaten": 5,
+    "tools_broken": 1,
+    "first_joined": "Jun 03, 2022"
+  },
+  "775be951-a15a-4162-b260-8c05830859c4": {
+    "playtime": 1311,
+    "walked": 1,
+    "dived": 0,
+    "climbed": 0,
+    "fallen": 0,
+    "jumps": 401,
+    "damage_dealt": 56,
+    "damage_taken": 305,
+    "mob_kills": 4,
+    "spiders": 1,
+    "stone": 22,
+    "armor": 1,
+    "weapons": 6,
+    "loom": 1,
+    "first_joined": "Jun 14, 2022"
+  },
+  "bde8ed40-4482-4a59-867b-041c90590f6c": {
+    "playtime": 274,
+    "walked": 0,
+    "climbed": 0,
+    "fallen": 0,
+    "jumps": 118,
+    "damage_dealt": 134,
+    "damage_taken": 300,
+    "deaths": 1,
+    "first_joined": "Feb 27, 2022"
+  },
+  "ccd9ae1c-d3a2-4442-ae5d-2617a82aeb9e": {
+    "playtime": 5522,
+    "walked": 5,
+    "ridden": 0,
+    "swum": 0,
+    "dived": 0,
+    "climbed": 0,
+    "fallen": 0,
+    "jumps": 1543,
+    "damage_dealt": 2,
+    "damage_taken": 875,
+    "deaths": 1,
+    "excavator": 6,
+    "shears": 17,
+    "junk_food": 7,
+    "first_joined": "Nov 28, 2021"
+  },
+  "e8e1063b-2f05-4d32-83c7-dc5b9ff0f514": {
+    "playtime": 792,
+    "walked": 0,
+    "swum": 0,
+    "dived": 0,
+    "climbed": 0,
+    "fallen": 0,
+    "jumps": 522,
+    "damage_dealt": 83,
+    "damage_taken": 486,
+    "deaths": 1,
+    "excavator": 9,
+    "trees": 1,
+    "first_joined": "Mar 16, 2022"
   }
 }
