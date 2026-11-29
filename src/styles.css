@@ -5,6 +5,10 @@
   --font-sans: 'PixelCraft', sans-serif;
 }
 
+html {
+  font-size: 16px;
+}
+
 html, body, h1, h2, h3, h4, h5, h6, p, a, button, input {
   font-family: 'PixelCraft', sans-serif;
 }
