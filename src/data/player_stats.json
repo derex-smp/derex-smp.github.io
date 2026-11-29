@@ -596,7 +596,7 @@
     "playtime": 397,
     "damage_taken": 31080,
     "deaths": 129,
-    "first_joined": "Apr 19, 2025"
+    "first_joined": "Apr 18, 2025"
   },
   "5643e3b2-2bfa-49f3-9c61-719fc57a6d3e": {
     "playtime": 52,
@@ -2136,7 +2136,8 @@
     "kills": 20,
     "deaths": 98,
     "mob_kills": 6395,
-    "tools_broken": 1
+    "tools_broken": 1,
+    "first_joined": "Nov 02, 2026"
   },
   "97603464-0e32-4160-8ef3-f2108759164e": {
     "playtime": 85,
@@ -12805,7 +12806,7 @@
     "damage_dealt": 300,
     "damage_taken": 306,
     "deaths": 1,
-    "first_joined": "Jan 18, 2026"
+    "first_joined": "Aug 06, 2025"
   },
   "15a6ff75-2a1c-4d40-be15-13a5f51a755d": {
     "playtime": 13184,
@@ -16476,7 +16477,7 @@
   },
   "d6ed8302-e10a-48b0-94a7-44915487982a": {
     "playtime": 358,
-    "first_joined": "Aug 05, 2025"
+    "first_joined": "Aug 04, 2025"
   },
   "ed7ad1e4-a2cb-4bb1-9312-3a9b9ba79fb9": {
     "playtime": 56,
@@ -17864,7 +17865,7 @@
     "fallen": 0,
     "jumps": 174,
     "damage_taken": 50,
-    "first_joined": "Feb 10, 2026"
+    "first_joined": "Aug 07, 2025"
   },
   "208eedc3-1dba-46cf-9384-eae27aeab738": {
     "playtime": 137,
@@ -18046,7 +18047,8 @@
     "potions": 2,
     "water_buckets": 31,
     "trades": 1,
-    "pearls": 16
+    "pearls": 16,
+    "first_joined": "Jan 06, 2025"
   },
   "53c95a6d-26c3-44a4-9574-a760a9c4667b": {
     "playtime": 28,
@@ -21062,7 +21064,7 @@
     "stone": 58,
     "excavator": 15,
     "grindstone": 1,
-    "first_joined": "Feb 24, 2025"
+    "first_joined": "Feb 16, 2025"
   },
   "bd38aa53-e955-443e-a49d-dd3ebf609a09": {
     "playtime": 10305,
@@ -25548,7 +25550,8 @@
     "first_joined": "Oct 26, 2026"
   },
   "807ed616-a77d-4a4a-9a0f-b3932ed1bbee": {
-    "playtime": 300
+    "playtime": 300,
+    "first_joined": "Nov 02, 2026"
   },
   "6f68d63f-fd6b-4b93-a97a-9fd7665067a7": {
     "playtime": 41,
@@ -26691,7 +26694,8 @@
   },
   "1210035a-099d-433b-9767-d2b0ab97c5ab": {
     "playtime": 4152,
-    "dived": 0
+    "dived": 0,
+    "first_joined": "Nov 25, 2026"
   },
   "146856a9-da8b-4228-8087-933241c23e57": {
     "playtime": 83
@@ -26724,7 +26728,8 @@
     "beds_blown": 1
   },
   "a2268d9a-aff7-4264-aecd-79bda731ac82": {
-    "playtime": 12
+    "playtime": 12,
+    "first_joined": "Nov 25, 2026"
   },
   "560b8be6-4740-475a-b53a-dade9ca95bd3": {
     "playtime": 5
@@ -26733,25 +26738,31 @@
     "playtime": 8
   },
   "8f9b5bb7-6b71-4d36-8651-1f2a2375edf6": {
-    "playtime": 0
+    "playtime": 0,
+    "first_joined": "Nov 25, 2026"
   },
   "52a473db-4615-4146-b6df-c31f3907a8d0": {
-    "playtime": 15
+    "playtime": 15,
+    "first_joined": "Nov 25, 2026"
   },
   "46b165c0-134c-4d3f-ab85-9b61d8c8c5f6": {
-    "playtime": 2
+    "playtime": 2,
+    "first_joined": "Nov 25, 2026"
   },
   "cf720c88-629c-4251-9e66-768258e6c4fc": {
-    "playtime": 0
+    "playtime": 0,
+    "first_joined": "Nov 25, 2026"
   },
   "b3f4028b-9e8d-4008-948f-8d8762c3c0c6": {
     "playtime": 14
   },
   "2847cd27-9b95-43d1-92b7-de74c087e115": {
-    "playtime": 1
+    "playtime": 1,
+    "first_joined": "Nov 25, 2026"
   },
   "cbd9d0e0-02d7-48cf-bbb4-e8dac9522343": {
-    "playtime": 2
+    "playtime": 2,
+    "first_joined": "Nov 25, 2026"
   },
   "16b4f2ca-5ccc-4c4e-ae0d-460f385a794b": {
     "playtime": 0
@@ -26772,16 +26783,20 @@
     "playtime": 1
   },
   "b93cd621-6053-4af6-ab3f-4f52caa5c366": {
-    "playtime": 1
+    "playtime": 1,
+    "first_joined": "Nov 25, 2026"
   },
   "1eb859f9-a17e-44bd-8fda-b9691499b11b": {
-    "playtime": 3
+    "playtime": 3,
+    "first_joined": "Nov 25, 2026"
   },
   "4e0ce57f-c87c-4506-b153-a891d133cc06": {
-    "playtime": 21
+    "playtime": 21,
+    "first_joined": "Nov 25, 2026"
   },
   "b9516194-5772-4030-93a3-d91919040a5c": {
-    "playtime": 5
+    "playtime": 5,
+    "first_joined": "Nov 26, 2026"
   },
   "31a00ce0-593c-41b6-9f26-3f1c1a9d5945": {
     "playtime": 1
@@ -26817,7 +26832,8 @@
     "playtime": 7
   },
   "991154c7-36e1-487e-9b33-64b400d6fad2": {
-    "playtime": 3
+    "playtime": 3,
+    "first_joined": "Nov 26, 2026"
   },
   "0c78a7e0-d5fd-481a-931e-4dc22f8b0736": {
     "playtime": 8
@@ -26835,7 +26851,8 @@
     "playtime": 2
   },
   "f1d68c59-d3e5-4195-bcd5-9bb07d5f293e": {
-    "playtime": 2
+    "playtime": 2,
+    "first_joined": "Nov 26, 2026"
   },
   "60c2bca1-9520-4d9d-b25b-665b38952dc7": {
     "playtime": 14
@@ -26844,7 +26861,8 @@
     "playtime": 10
   },
   "dfb548fa-2898-4c19-9c78-85518d1f92ba": {
-    "playtime": 1
+    "playtime": 1,
+    "first_joined": "Nov 26, 2026"
   },
   "056f9afa-cd71-4fa8-a3b1-9d68ed21a0cd": {
     "playtime": 4
@@ -26905,7 +26923,8 @@
     "damage_taken": 3181,
     "deaths": 11,
     "mob_kills": 1,
-    "potions": 2
+    "potions": 2,
+    "first_joined": "Nov 28, 2026"
   },
   "667d675d-f974-4be1-9ed4-1b5e85c93504": {
     "playtime": 460
@@ -26915,5 +26934,68 @@
   },
   "369454ed-742e-4808-b59d-c3cb3671de5f": {
     "first_joined": "Sep 25, 2020"
+  },
+  "30b92819-63e1-4393-bb70-108c348309b5": {
+    "first_joined": "Feb 20, 2025"
+  },
+  "23e65dbf-a4dd-48cf-8f2c-ded2b564e7fe": {
+    "first_joined": "Feb 20, 2025"
+  },
+  "ad4bd0b8-3fb2-420e-a505-152597a7c86a": {
+    "first_joined": "Mar 07, 2025"
+  },
+  "fbe9c461-c1e1-4731-9c1e-843af4bbb314": {
+    "first_joined": "Mar 19, 2025"
+  },
+  "cf2fc8e0-60d9-49a7-96d8-be411e8a46e3": {
+    "first_joined": "Mar 30, 2025"
+  },
+  "d1e4c2fe-b933-47fb-9352-65a76b97a4e8": {
+    "first_joined": "Mar 30, 2025"
+  },
+  "729416cc-a5cf-4437-b3dc-e58610ab2ad0": {
+    "first_joined": "Apr 02, 2025"
+  },
+  "b261822b-4817-4f5a-8be9-e980792d7034": {
+    "first_joined": "Aug 06, 2025"
+  },
+  "6be726c8-ac2e-460a-bf46-bf30df21a78e": {
+    "first_joined": "Aug 07, 2025"
+  },
+  "967882c0-5388-4c9b-8ef6-c0974dd5c61a": {
+    "first_joined": "Aug 07, 2025"
+  },
+  "df5081ac-9c32-45b4-80a8-f110d2ec9cba": {
+    "first_joined": "Aug 14, 2025"
+  },
+  "a228e53a-1082-4ed6-a3b3-2d492406b3e8": {
+    "first_joined": "Aug 14, 2025"
+  },
+  "cc6c209f-6c1c-4c59-b8c6-5a471af48f2f": {
+    "first_joined": "Aug 14, 2025"
+  },
+  "59d4ed6d-80cc-4768-acdf-9c30bd05dac3": {
+    "first_joined": "Dec 06, 2025"
+  },
+  "aaa28cde-2dca-4cd8-bcac-37230bf00f5b": {
+    "first_joined": "Dec 30, 2025"
+  },
+  "7ba98a41-f465-37af-a4a5-080a63e34bd8": {
+    "first_joined": "Jan 18, 2026"
+  },
+  "82f26fcb-74ba-33e6-9545-2ee23e3826fa": {
+    "first_joined": "May 29, 2026"
+  },
+  "75328937-42bd-33f5-85b7-7ffee026c33e": {
+    "first_joined": "Aug 30, 2026"
+  },
+  "cbf50625-62f7-33a4-9e18-7b423e882a7e": {
+    "first_joined": "Sep 26, 2026"
+  },
+  "39aed863-7414-4ce4-a067-6536377830a8": {
+    "first_joined": "Sep 26, 2026"
+  },
+  "cd9b3914-109a-317f-a2c9-e74d5b59d218": {
+    "first_joined": "Nov 28, 2026"
   }
 }
