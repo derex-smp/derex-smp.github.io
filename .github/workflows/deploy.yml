@@ -36,7 +36,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add src/data/player_history.json src/data/punishments.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-moderate new player names [skip ci]" && git push)
+          if ! git diff --staged --quiet; then
+            git commit --amend --no-edit
+            git push --force-with-lease
+          fi
       - name: Install, build, and upload your site output
         uses: withastro/action@v6
         # with:

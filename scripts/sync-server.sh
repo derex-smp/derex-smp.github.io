@@ -71,6 +71,12 @@ fi
 if [ "$CHANGED" -eq 1 ]; then
     git config user.name "derex smp"
     git config user.email "derex-smp@users.noreply.github.com"
-    git commit -m "Auto-sync player roster, statistics, and punishments from server"
-    git push origin main
+    SYNC_MSG="Auto-sync player roster, statistics, and punishments from server"
+    if [ "$(git log -1 --pretty=%s)" = "$SYNC_MSG" ]; then
+        git commit --amend --no-edit
+        git push --force-with-lease origin main
+    else
+        git commit -m "$SYNC_MSG"
+        git push origin main
+    fi
 fi
