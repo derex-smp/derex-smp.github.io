@@ -12,23 +12,27 @@ const formattedDate = punishmentDate
   : undefined;
 ---
 
-<div class="card h-[280px] flex flex-col justify-between">
-  <img
-    src={`/avatars/${uuid}.png`}
-    onerror={`this.onerror=null;this.src='https://mc-heads.net/avatar/${uuid}/100';`}
-    alt={`${name}'s head`}
-    title={pastNames && pastNames.length > 0 ? `${name}, previously known as ${pastNames.join(", ")}` : name}
-    width="100"
-    height="100"
-    class="w-[100px] h-[100px] mx-auto mb-2.5 block [image-rendering:pixelated]"
-    loading="lazy"
-    decoding="async"
-  />
-  <h2><a href={`/player/${name}`}>{name}</a></h2>
-  {
-    pastNames && pastNames.length > 0 && (
-      <p class="text-xs text-gray-600 line-clamp-2 leading-normal" title={`aka: ${pastNames.join(", ")}`}>aka: {pastNames.join(", ")}</p>
-    )
-  }
-  {formattedDate && <p>Date: {formattedDate}</p>}
+<div class="card h-[280px] flex flex-col">
+  <div>
+    <img
+      src={`/avatars/${uuid}.png`}
+      onerror={`this.onerror=null;this.src='https://mc-heads.net/avatar/${uuid}/100';`}
+      alt={`${name}'s head`}
+      title={pastNames && pastNames.length > 0 ? `${name}, previously known as ${pastNames.join(", ")}` : name}
+      width="100"
+      height="100"
+      class="w-[100px] h-[100px] mx-auto mb-2.5 block [image-rendering:pixelated]"
+      loading="lazy"
+      decoding="async"
+    />
+    <h2><a href={`/player/${name}`}>{name}</a></h2>
+  </div>
+  <div class="flex-1 flex items-center justify-center">
+    {
+      pastNames && pastNames.length > 0 && (
+        <p class="text-xs text-gray-600 line-clamp-2 leading-normal" title={`aka: ${pastNames.join(", ")}`}>aka: {pastNames.join(", ")}</p>
+      )
+    }
+  </div>
+  {formattedDate && <p class="mt-auto whitespace-nowrap">Date: {formattedDate}</p>}
 </div>
